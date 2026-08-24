@@ -41,6 +41,10 @@ function buildMovieSummary(movie) {
   };
 }
 
+function nextReviewId(movie) {
+  return movie.reviews.reduce((maxId, review) => Math.max(maxId, review.id), 0) + 1;
+}
+
 function sendJson(response, statusCode, payload) {
   response.writeHead(statusCode, { "Content-Type": "application/json" });
   response.end(JSON.stringify(payload));
@@ -133,7 +137,7 @@ function createApp() {
         }
 
         const review = {
-          id: movie.reviews.length + 1,
+          id: nextReviewId(movie),
           reviewer: reviewer.trim(),
           rating,
           comment: comment.trim(),
