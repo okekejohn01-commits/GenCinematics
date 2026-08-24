@@ -1,0 +1,17 @@
+{
+  "name": "gencinematics",
+  "version": "1.0.0",
+  "description": "Minimal movie review API for GenCinematics",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://localhost:26831/okekejohn01-commits/GenCinematics"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
